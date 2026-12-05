@@ -3,7 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bhomik Maheshwari — Secure API Design | Backend Engineering</title>
+<title>Bhomik Maheshwari — Backend Engineer | Node.js · NestJS · Python</title>
+<meta name="description" content="Backend engineer building secure, real-time and API-driven systems with Node.js, NestJS and Python, now building LLM applications (RAG, tool calling).">
+<meta property="og:title" content="Bhomik Maheshwari — Backend Engineer">
+<meta property="og:description" content="Node.js · NestJS · Python · LLM & RAG applications. Open to backend and AI engineering roles.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a0a0a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' text-anchor='middle' fill='%2300ff88'%3EBM%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -26,10 +31,19 @@
     background: var(--bg);
     color: var(--text);
     overflow-x: hidden;
-    cursor: none;
   }
 
-  /* Custom cursor */
+  /* Custom cursor (only for mouse users) */
+  .cursor, .cursor-ring { display: none; }
+  @media (hover: hover) and (pointer: fine) {
+    body { cursor: none; }
+    a, button { cursor: none; }
+    .cursor, .cursor-ring { display: block; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .exp-item, .project-card, .animate-in { opacity: 1 !important; transform: none !important; }
+  }
   .cursor {
     width: 12px; height: 12px;
     background: var(--accent);
@@ -164,6 +178,7 @@
     margin-bottom: 3rem;
   }
   .hero-desc span { color: var(--text); }
+  .hero-desc strong { color: var(--text); font-weight: 400; }
 
   .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
 
@@ -607,33 +622,33 @@
   <div class="hero-glow"></div>
 
   <div class="hero-content">
-    <div class="hero-tag animate-in delay-1">Available for opportunities</div>
+    <div class="hero-tag animate-in delay-1">Open to backend &amp; AI engineering roles</div>
     <h1 class="hero-name animate-in delay-2">
       <span class="line1">Bhomik</span><br>
       <span class="line2">Maheshwari</span>
     </h1>
     <p class="hero-desc animate-in delay-3">
-      <span>Software Developer</span> specializing in secure API design, scalable backend systems and containerized infrastructure. <strong>Node.js · NestJS · OpenSearch · Podman</strong>
+      <span>Backend Engineer</span> building secure, real-time and API-driven systems, now extending into LLM applications. <strong>Node.js · NestJS · Python · MySQL</strong>
     </p>
     <div class="hero-cta animate-in delay-4">
       <a href="#projects" class="btn btn-primary">View Projects →</a>
-      <a href="mailto:bhomikmaheshwari27@gmail.com" class="btn btn-outline">Hire Me</a>
-      <a href="https://www.linkedin.com/in/bhomik27/" target="_blank" class="btn btn-outline">LinkedIn ↗</a>
+      <a href="mailto:bhomikmaheshwari27@gmail.com" class="btn btn-outline">Contact Me</a>
+      <a href="https://www.linkedin.com/in/bhomik27/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn ↗</a>
     </div>
   </div>
 
   <div class="hero-stats animate-in delay-5">
     <div>
-      <div class="stat-num">25%</div>
-      <div class="stat-label">Performance<br>boost delivered</div>
+      <div class="stat-num">1+ yr</div>
+      <div class="stat-label">Professional<br>backend experience</div>
     </div>
     <div>
-      <div class="stat-num">35%</div>
-      <div class="stat-label">Bug reduction<br>via testing</div>
+      <div class="stat-num">5+</div>
+      <div class="stat-label">Django &amp; DRF<br>projects built</div>
     </div>
     <div>
-      <div class="stat-num">1.8yr</div>
-      <div class="stat-label">Industry<br>experience</div>
+      <div class="stat-num">LLM</div>
+      <div class="stat-label">Tool-calling<br>app built</div>
     </div>
   </div>
 
@@ -652,52 +667,22 @@
   </div>
   <div class="about-grid">
     <div class="about-text">
-      <p>I'm a <span>Software Developer</span> with a strong background in full-stack development and <span>secure software practices</span> — building APIs, responsive web applications, and efficient backend systems with a focus on infrastructure automation and security.</p>
-      <p>My stack spans <strong>Node.js, NestJS, OpenSearch, MySQL</strong> and containerization tools like <strong>Podman</strong>, with additional experience in <strong>AWS, Jenkins</strong>, and Elasticsearch. I design for scalability, reliability and future-readiness.</p>
-      <p>I sharpened my skills through an intensive <span>Sharpener bootcamp (2023–2025)</span> before stepping into professional roles at StraightArc Technologies, where I progressed from Associate to full Software Developer.</p>
-      <p>Known for my <span>adaptability and problem-solving mindset</span>, I continuously learn new technologies to stay ahead and deliver production-grade solutions.</p>
+      <p>I'm a <span>backend engineer</span> with 1+ year of professional experience building REST APIs, real-time services and search layers with <strong>Node.js, NestJS and MySQL</strong>.</p>
+      <p>At StraightArc Technologies I worked on <strong>CyberRange</strong>, a licensed cybersecurity training platform. I owned a real-time chat service for it, integrated with its PHP application, and built backend components for a SOC application using Elasticsearch queries and MySQL stored procedures.</p>
+      <p>Since July 2026 I've been part of Airtribe's <span>AI-first software developer cohort</span>, building in Python with LLMs: RAG, tool calling and agent workflows, alongside Django and FastAPI backend projects.</p>
+      <p>I'm looking for <span>backend or AI engineering roles</span> where I can build reliable systems and LLM-powered features.</p>
     </div>
     <div class="about-details">
-      <div class="detail-row">
-        <span class="detail-key">Location</span>
-        <span class="detail-val">10-A Meera Nagar, Bhuwana, Udaipur, Rajasthan</span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-key">Education</span>
-        <span class="detail-val">B.Tech — Information Technology</span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-key">University</span>
-        <span class="detail-val">Marwadi University, Rajkot (2016–2021)</span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-key">GPA</span>
-        <span class="detail-val">7.62 / 10</span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-key">Bootcamp</span>
-        <span class="detail-val">Full-Stack Web Dev — Sharpener (2023–2025)</span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-key">Experience</span>
-        <span class="detail-val">1 Year 1 Month (Professional)</span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-key">Languages</span>
-        <span class="detail-val">Hindi (Native) · English (Professional)</span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-key">LinkedIn</span>
-        <span class="detail-val"><a href="https://www.linkedin.com/in/bhomik27/" target="_blank" style="color:var(--accent);text-decoration:none;">linkedin.com/in/bhomik27</a></span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-key">Email</span>
-        <span class="detail-val">bhomikmaheshwari27@gmail.com</span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-key">Phone</span>
-        <span class="detail-val">+91-8107563881</span>
-      </div>
+      <div class="detail-row"><span class="detail-key">Location</span><span class="detail-val">Udaipur, Rajasthan, India</span></div>
+      <div class="detail-row"><span class="detail-key">Education</span><span class="detail-val">B.Tech — Information Technology</span></div>
+      <div class="detail-row"><span class="detail-key">University</span><span class="detail-val">Marwadi University, Rajkot (2021)</span></div>
+      <div class="detail-row"><span class="detail-key">GPA</span><span class="detail-val">7.62 / 10</span></div>
+      <div class="detail-row"><span class="detail-key">Training</span><span class="detail-val">Sharpener full-stack program · Airtribe AI-first cohort</span></div>
+      <div class="detail-row"><span class="detail-key">Experience</span><span class="detail-val">1+ year (professional)</span></div>
+      <div class="detail-row"><span class="detail-key">Languages</span><span class="detail-val">Hindi (Native) · English (Professional)</span></div>
+      <div class="detail-row"><span class="detail-key">LinkedIn</span><span class="detail-val"><a href="https://www.linkedin.com/in/bhomik27/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">linkedin.com/in/bhomik27</a></span></div>
+      <div class="detail-row"><span class="detail-key">GitHub</span><span class="detail-val"><a href="https://github.com/bhomik27" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">github.com/bhomik27</a></span></div>
+      <div class="detail-row"><span class="detail-key">Email</span><span class="detail-val">bhomikmaheshwari27@gmail.com</span></div>
     </div>
   </div>
 </section>
@@ -717,66 +702,75 @@
         <span class="tag">Node.js</span>
         <span class="tag">NestJS</span>
         <span class="tag">Express.js</span>
-        <span class="tag">WebSockets</span>
-        <span class="tag">Server-Side JS</span>
-        <span class="tag">MVC Architecture</span>
+        <span class="tag">Django / DRF</span>
+        <span class="tag">FastAPI</span>
+        <span class="tag">WebSocket / Socket.io</span>
       </div>
     </div>
     <div class="skill-card">
-      <div class="skill-cat">APIs & Security</div>
-      <div class="skill-name">Secure API Design</div>
+      <div class="skill-cat">APIs &amp; Auth</div>
+      <div class="skill-name">API Design</div>
       <div class="skill-tags">
-        <span class="tag">RESTful APIs</span>
-        <span class="tag">JWT</span>
-        <span class="tag">API Documentation</span>
+        <span class="tag">REST APIs</span>
+        <span class="tag">JWT / RBAC</span>
+        <span class="tag">Swagger / OpenAPI</span>
         <span class="tag">Postman</span>
-        <span class="tag">Secure API Design</span>
-        <span class="tag">JSON</span>
+        <span class="tag">API Security</span>
       </div>
     </div>
     <div class="skill-card">
-      <div class="skill-cat">Database & Search</div>
+      <div class="skill-cat">Data &amp; Search</div>
       <div class="skill-name">Data Management</div>
       <div class="skill-tags">
         <span class="tag">MySQL</span>
+        <span class="tag">Stored Procedures &amp; Triggers</span>
+        <span class="tag">Elasticsearch / OpenSearch</span>
+        <span class="tag">Redis</span>
+        <span class="tag">Sequelize</span>
+        <span class="tag">SQLAlchemy</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-cat">Languages</div>
+      <div class="skill-name">Languages</div>
+      <div class="skill-tags">
+        <span class="tag">JavaScript (ES6+)</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">Python</span>
         <span class="tag">SQL</span>
-        <span class="tag">Sequelize ORM</span>
-        <span class="tag">Elasticsearch</span>
-        <span class="tag">OpenSearch</span>
-        <span class="tag">DB Optimization</span>
       </div>
     </div>
     <div class="skill-card">
-      <div class="skill-cat">Frontend</div>
-      <div class="skill-name">Frontend & Languages</div>
+      <div class="skill-cat">Cloud &amp; Tools</div>
+      <div class="skill-name">Cloud &amp; DevOps</div>
       <div class="skill-tags">
-        <span class="tag">React.js</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">C / C++</span>
-        <span class="tag">HTML / CSS</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-cat">Cloud & Infrastructure</div>
-      <div class="skill-name">DevOps & Containers</div>
-      <div class="skill-tags">
-        <span class="tag">AWS</span>
-        <span class="tag">Jenkins</span>
+        <span class="tag">AWS (EC2, S3)</span>
+        <span class="tag">Docker</span>
         <span class="tag">Podman</span>
         <span class="tag">Nginx</span>
+        <span class="tag">Linux</span>
         <span class="tag">Git</span>
-        <span class="tag">Containerization</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-cat">AI / LLM</div>
+      <div class="skill-name">LLM Applications</div>
+      <div class="skill-tags">
+        <span class="tag">Tool / Function Calling</span>
+        <span class="tag">RAG</span>
+        <span class="tag">OpenAI SDK</span>
+        <span class="tag">Python</span>
+        <span class="tag">Learning in progress</span>
       </div>
     </div>
     <div class="skill-card">
       <div class="skill-cat">Process</div>
       <div class="skill-name">Engineering Practices</div>
       <div class="skill-tags">
+        <span class="tag">System Design</span>
+        <span class="tag">Agile / Scrum</span>
         <span class="tag">SDLC</span>
-        <span class="tag">Agile</span>
-        <span class="tag">Edge Case Testing</span>
-        <span class="tag">Infrastructure Automation</span>
-        <span class="tag">AI-Assisted Dev</span>
+        <span class="tag">pytest</span>
       </div>
     </div>
   </div>
@@ -792,37 +786,45 @@
   <div class="exp-timeline">
     <div class="exp-item">
       <div class="exp-dot"></div>
-      <div class="exp-date">Jun 2025 — Mar 2026 · 10 months</div>
+      <div class="exp-date">Jul 2026 — Present</div>
+      <div class="exp-role">AI-First Software Developer Cohort</div>
+      <div class="exp-company">Airtribe · Training program</div>
+      <ul class="exp-points">
+        <li>Building LLM applications in Python: <strong>RAG pipelines, tool / function calling</strong> and agent workflows.</li>
+        <li>Advanced DSA and Python problem solving, plus AI and LLM fundamentals.</li>
+        <li>Built 5+ Django applications and an LLM tool-calling application.</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <div class="exp-dot"></div>
+      <div class="exp-date">Mar 2025 — Apr 2026 · 13 months</div>
       <div class="exp-role">Software Developer</div>
       <div class="exp-company">StraightArc Technologies Pvt. Ltd. · Udaipur</div>
       <ul class="exp-points">
-        <li>Played a key role in API development and optimization, enhancing system performance and reliability by <strong>25%</strong>.</li>
-        <li>Developed comprehensive API documentation to facilitate future integrations and reduce onboarding time by <strong>30%</strong>.</li>
-        <li>Managed MySQL database systems, ensuring seamless integration with user interfaces and reducing latency by <strong>20%</strong>.</li>
-        <li>Conducted extensive edge-case testing via Postman and manual methods, increasing API robustness and cutting bugs by <strong>35%</strong>.</li>
-        <li>Built secure backend infrastructure using NestJS, OpenSearch, Node.js, JWT, WebSocket, Podman and Jenkins.</li>
+        <li>Owned a standalone <strong>real-time group chat service</strong> (Node.js, Socket.io) for CyberRange, a licensed cybersecurity training platform used by students, professors and security professionals. Integrated it with the PHP application via REST APIs and a shared MySQL database, authenticated users with the platform’s login token, and added file sharing and multimedia messaging.</li>
+        <li>Built backend components for a <strong>SOC application</strong>: Elasticsearch queries for log and alert retrieval through APIs, plus MySQL stored procedures and triggers.</li>
+        <li>Designed and developed REST APIs and MySQL schemas in NestJS / Node.js, working directly with the UI team on integration and API documentation (Swagger / OpenAPI).</li>
+        <li>Implemented JWT authentication with role-based access control (RBAC) and containerized services with Docker / Podman.</li>
       </ul>
     </div>
     <div class="exp-item">
       <div class="exp-dot"></div>
-      <div class="exp-date">Mar 2025 — Jun 2025 · 4 months</div>
-      <div class="exp-role">Associate Software Developer</div>
-      <div class="exp-company">StraightArc Technologies Pvt. Ltd. · Udaipur, Rajasthan</div>
+      <div class="exp-date">Dec 2023 — Feb 2025</div>
+      <div class="exp-role">Full-Stack Web Development Program</div>
+      <div class="exp-company">Sharpener · Training program</div>
       <ul class="exp-points">
-        <li>Joined as an Associate Developer, contributing to backend API features and database integration tasks.</li>
-        <li>Gained hands-on production experience with NestJS, MySQL, and RESTful API design patterns.</li>
-        <li>Rapidly promoted to Software Developer within 4 months based on performance and technical growth.</li>
+        <li>Intensive hands-on program covering Node.js, Express.js, MySQL, React.js and AWS deployment.</li>
+        <li>Built full-stack projects, including a real-time chat app and an expense tracker with payments.</li>
       </ul>
     </div>
     <div class="exp-item">
       <div class="exp-dot"></div>
-      <div class="exp-date">Dec 2023 — Feb 2025 · 1 year 3 months</div>
-      <div class="exp-role">Trainee — Full-Stack Web Development</div>
-      <div class="exp-company">Sharpener</div>
+      <div class="exp-date">Jul 2021 — Nov 2023</div>
+      <div class="exp-role">Freelance Web Developer</div>
+      <div class="exp-company">Self-employed · Udaipur</div>
       <ul class="exp-points">
-        <li>Completed an intensive full-stack bootcamp covering Node.js, React.js, MySQL, Express.js and AWS deployment.</li>
-        <li>Built production-ready projects including a real-time group chat app and a full-stack expense tracker.</li>
-        <li>Developed a strong foundation in backend architecture, REST APIs, security practices and cloud infrastructure.</li>
+        <li>Designed and built websites for small businesses using HTML, CSS, JavaScript and Wix.</li>
+        <li>Helped run a family LED lighting business: catalog, design selection, sourcing and licensing.</li>
       </ul>
     </div>
   </div>
@@ -839,44 +841,78 @@
     <div class="project-card">
       <div class="project-card-glow"></div>
       <div class="project-num">01</div>
-      <div class="project-title">Real-Time Group Chat App</div>
-      <div class="project-duration">⏱ 5 Weeks</div>
+      <div class="project-title">Resume Assistant</div>
+      <div class="project-duration">Python · LLM tool calling</div>
       <p class="project-desc">
-        A scalable real-time chat platform with JWT authentication, group messaging, file uploads, and automated message archiving via cron jobs. Built with a responsive frontend and MVC backend for long-term maintainability.
+        An LLM application that uses function calling to list, read, search and write resume files (PDF, DOCX, TXT) and answer from their actual contents. File access is restricted to the project directory, and the file tools are covered by 7 unit tests.
       </p>
       <div class="project-tech">
-        <span class="tech-tag">Node.js</span>
-        <span class="tech-tag">Express.js</span>
-        <span class="tech-tag">Socket.io</span>
-        <span class="tech-tag">MySQL</span>
-        <span class="tech-tag">Sequelize ORM</span>
-        <span class="tech-tag">JWT</span>
-        <span class="tech-tag">Cron Jobs</span>
-        <span class="tech-tag">MVC</span>
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">OpenAI SDK</span>
+        <span class="tech-tag">OpenRouter</span>
+        <span class="tech-tag">Tool Calling</span>
+        <span class="tech-tag">pypdf</span>
+        <span class="tech-tag">python-docx</span>
       </div>
-      <a href="https://github.com/bhomik27" target="_blank" class="project-link">View on GitHub ↗</a>
+      <a href="https://github.com/bhomik27/llm-file-assistant" target="_blank" rel="noopener" class="project-link">View on GitHub ↗</a>
     </div>
 
     <div class="project-card">
       <div class="project-card-glow"></div>
       <div class="project-num">02</div>
-      <div class="project-title">Full-Stack Expense Tracker</div>
-      <div class="project-duration">⏱ 6 Weeks</div>
+      <div class="project-title">SubLedger</div>
+      <div class="project-duration">FastAPI · Billing backend</div>
       <p class="project-desc">
-        A production-deployed expense management application with JWT auth, Blowfish encryption, Razorpay payment gateway, AWS deployment with Nginx, downloadable expense reports, and password reset functionality — improving uptime by 30%.
+        A subscription and billing backend covering plans, customers, subscriptions, invoices, payments and an append-only ledger. Built with a routes → services → repositories design, an ERD, Decimal-based money handling and a 46-test pytest suite.
+      </p>
+      <div class="project-tech">
+        <span class="tech-tag">FastAPI</span>
+        <span class="tech-tag">SQLAlchemy</span>
+        <span class="tech-tag">Pydantic</span>
+        <span class="tech-tag">Docker</span>
+        <span class="tech-tag">pytest</span>
+      </div>
+      <a href="https://github.com/bhomik27/subLedger" target="_blank" rel="noopener" class="project-link">View on GitHub ↗</a>
+    </div>
+
+    <div class="project-card">
+      <div class="project-card-glow"></div>
+      <div class="project-num">03</div>
+      <div class="project-title">PulseNotify</div>
+      <div class="project-duration">Django REST · Async tasks</div>
+      <p class="project-desc">
+        A flight price alert backend: Celery beat checks prices every 60 seconds against a price feed and fires asynchronous notifications. Includes JWT authentication, an admin summary endpoint and a Postman test collection.
+      </p>
+      <div class="project-tech">
+        <span class="tech-tag">Django REST</span>
+        <span class="tech-tag">Celery</span>
+        <span class="tech-tag">Redis</span>
+        <span class="tech-tag">PostgreSQL</span>
+        <span class="tech-tag">JWT</span>
+        <span class="tech-tag">Docker</span>
+      </div>
+      <a href="https://github.com/bhomik27/pulseNotify" target="_blank" rel="noopener" class="project-link">View on GitHub ↗</a>
+    </div>
+
+    <div class="project-card">
+      <div class="project-card-glow"></div>
+      <div class="project-num">04</div>
+      <div class="project-title">Expense Tracker</div>
+      <div class="project-duration">Node.js · Full-stack</div>
+      <p class="project-desc">
+        A full-stack expense management app with JWT authentication, bcrypt password hashing, password reset, Razorpay payments for premium access and expense reports stored on AWS S3.
       </p>
       <div class="project-tech">
         <span class="tech-tag">Node.js</span>
+        <span class="tech-tag">Express</span>
         <span class="tech-tag">MySQL</span>
-        <span class="tech-tag">Sequelize ORM</span>
-        <span class="tech-tag">JWT</span>
-        <span class="tech-tag">AWS</span>
-        <span class="tech-tag">Nginx</span>
+        <span class="tech-tag">Sequelize</span>
         <span class="tech-tag">Razorpay</span>
-        <span class="tech-tag">Blowfish Encryption</span>
+        <span class="tech-tag">AWS S3</span>
       </div>
-      <a href="https://github.com/bhomik27" target="_blank" class="project-link">View on GitHub ↗</a>
+      <a href="https://github.com/bhomik27/expense_tracker_Full_Stack" target="_blank" rel="noopener" class="project-link">View on GitHub ↗</a>
     </div>
+
   </div>
 </section>
 
@@ -889,45 +925,17 @@
   </div>
   <div class="cert-grid">
     <div class="cert-item">
-      <div class="cert-icon">🗄️</div>
+      <div class="cert-icon">🛡️</div>
       <div>
-        <div class="cert-name">SQL — Basic</div>
-        <div class="cert-provider">Database Fundamentals Certification</div>
-      </div>
-    </div>
-    <div class="cert-item">
-      <div class="cert-icon">🔍</div>
-      <div>
-        <div class="cert-name">NestJS Basics</div>
-        <div class="cert-provider">Backend Framework Certification</div>
-      </div>
-    </div>
-    <div class="cert-item">
-      <div class="cert-icon">🌐</div>
-      <div>
-        <div class="cert-name">Introduction to Packet Tracer</div>
-        <div class="cert-provider">Networking Fundamentals — Cisco</div>
+        <div class="cert-name">API Security Fundamentals</div>
+        <div class="cert-provider">APIsec University · 2025</div>
       </div>
     </div>
     <div class="cert-item">
       <div class="cert-icon">🤖</div>
       <div>
         <div class="cert-name">Machine Learning with Python</div>
-        <div class="cert-provider">AI & ML Fundamentals</div>
-      </div>
-    </div>
-    <div class="cert-item">
-      <div class="cert-icon">📱</div>
-      <div>
-        <div class="cert-name">Mobility and Devices Fundamentals</div>
-        <div class="cert-provider">Infrastructure & Devices</div>
-      </div>
-    </div>
-    <div class="cert-item">
-      <div class="cert-icon">⚡</div>
-      <div>
-        <div class="cert-name">Software Engineering Virtual Experience</div>
-        <div class="cert-provider">Industry Simulation Program</div>
+        <div class="cert-provider">Certificate of completion</div>
       </div>
     </div>
   </div>
@@ -939,21 +947,18 @@
     <div class="section-num" style="margin-bottom:1.5rem;">06 /</div>
     <h2 class="contact-headline">Let's build<br><span>something great.</span></h2>
     <p class="contact-sub">
-      Open to full-time roles, freelance projects and collaborations.<br>
-      Drop me a line — I respond fast.
+      Open to backend and AI engineering roles.<br>
+      Drop me a line and I'll get back to you.
     </p>
     <div class="contact-links">
       <a href="mailto:bhomikmaheshwari27@gmail.com" class="contact-link">
         <span>✉</span> bhomikmaheshwari27@gmail.com
       </a>
-      <a href="https://www.linkedin.com/in/bhomik27/" target="_blank" class="contact-link">
+      <a href="https://www.linkedin.com/in/bhomik27/" target="_blank" rel="noopener" class="contact-link">
         <span>in</span> linkedin.com/in/bhomik27
       </a>
-      <a href="https://github.com/bhomik27" target="_blank" class="contact-link">
+      <a href="https://github.com/bhomik27" target="_blank" rel="noopener" class="contact-link">
         <span>⌥</span> github.com/bhomik27
-      </a>
-      <a href="tel:+918107563881" class="contact-link">
-        <span>☎</span> +91-8107563881
       </a>
     </div>
   </div>
